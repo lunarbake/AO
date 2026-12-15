@@ -1,15 +1,19 @@
 # ☾ arcane odyssey
 
-just keeping this around lol
+just a place to keep the script lol
 
-lua script for arcane odyssey, originally made by a friend. hosting it here so it's still accessible.
+made by a friend of mine, now hosted here so it doesn't disappear into the void.
 
-### info
-- game: arcane odyssey
-- status: archived
+### stuff
+- lua script
+- made for arcane odyssey
+- open source (you can modify it but please do credit!)
 
 ### credits
-- script: iri_des
-- hosting: lunarbake
+- original creator: iri_des
+- hosted by: lunarbake
 
-feel free to look around. just don't remove the credits :)
+### files
+literally just one lol you can just look around and find it
+
+that's pretty much it. have fun with it!
