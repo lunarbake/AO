@@ -1,4 +1,6 @@
 # ☾ arcane odyssey
+> [!WARNING]
+> this script may be detected by the game's anti-cheat. use at your own risk!!!!!!!
 
 just a place to keep the script lol
 
